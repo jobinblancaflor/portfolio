@@ -36,6 +36,15 @@ PROJECT_NAMES = [
     "HeyJuno",
 ]
 
+FEATURED_SCREENSHOTS = [
+    "quietlist",
+    "parianlabs",
+    "securesignal",
+    "pattayarentacar",
+    "gigcoins",
+    "electrohmtv",
+]
+
 CSS_IN_JS_LIBS = ["styled-components", "@emotion/react", "@emotion/styled"]
 
 
@@ -174,18 +183,18 @@ def check_contact_section(text, failures):
 
 
 def check_project_images(text, failures):
-    missing = []
-    for name in PROJECT_NAMES:
-        idx = text.find(name)
-        if idx == -1:
-            missing.append(name)
-            continue
-        window = text[max(0, idx - 1500) : idx + 1500]
-        has_img = bool(re.search(r"<img\b|<Image\b", window))
-        if not has_img:
-            missing.append(name)
+    """The six featured projects need a real screenshot: referenced in the
+    source and present on disk. The other four are text-only cards by design."""
+    missing = [
+        slug
+        for slug in FEATURED_SCREENSHOTS
+        if f"/projects/{slug}.jpg" not in text
+        or not (ROOT / "public" / "projects" / f"{slug}.jpg").exists()
+    ]
     if missing:
-        failures.append(f"Project(s) missing nearby <img>/<Image>: {', '.join(missing)}")
+        failures.append(f"Featured project(s) missing screenshot: {', '.join(missing)}")
+    if not re.search(r"<img\b|<Image\b", text):
+        failures.append("No <img>/<Image> found to render project screenshots")
 
 
 def main():

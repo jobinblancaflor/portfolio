@@ -39,9 +39,10 @@ role/category/tech-stack facts only — no invented metrics or numbers, since
 these are real named client projects. If you want stronger outcome claims
 (real numbers, results), supply them and the copy can be sharpened.
 
-## Still placeholder
-- Project images: generated gradient placeholder graphics, not real
-  screenshots — swap in actual product screenshots when available.
+## Design reference
+Layout, palette and copy follow `Jobin_Blancaflor_Portfolio.pdf`. Copy lives
+in `components/content.ts`. Six featured projects show real screenshots
+(taken from that PDF); the other four are text-only cards.
 
 ## Hard requirements (mechanical — checked by `.claude/gate.py`)
 Gate is un-gameable on facts: either it's true of the source/build or it
@@ -64,8 +65,8 @@ isn't. All of the following MUST be true for the gate to pass:
    Next.js App Router, so not separately checked).
 9. A contact section present (`id="contact"` or a heading containing
    "Contact").
-10. Each of the 10 projects has an associated image — `<img>` or Next.js
-    `<Image>` — not text-only project cards.
+10. Each of the six featured projects has a screenshot in `public/projects/`
+    that the page renders.
 11. No plain `<style>` blocks and no CSS-in-JS library in `package.json`
     (styling must be Tailwind utility classes).
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -8,17 +8,10 @@ const inter = Inter({
   display: "swap",
 });
 
-const sora = Sora({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-  weight: ["500", "600", "700", "800"],
-});
-
 export const metadata: Metadata = {
-  title: "Jobin Blancaflor — Product-minded Software Engineer",
+  title: "Jobin Blancaflor — Senior Fullstack Developer",
   description:
-    "Jobin Blancaflor builds fast, reliable web products end to end — from architecture to pixel-perfect UI.",
+    "Senior fullstack developer building marketplaces, booking platforms, CRMs and AI-powered products with Bubble.io and hand-written code.",
 };
 
 export default function RootLayout({
@@ -27,7 +20,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${sora.variable}`}>
+    <html lang="en" className={inter.variable}>
       <body className="font-sans">{children}</body>
     </html>
   );
