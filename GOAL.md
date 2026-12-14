@@ -41,8 +41,8 @@ these are real named client projects. If you want stronger outcome claims
 
 ## Design reference
 Layout, palette and copy follow `Jobin_Blancaflor_Portfolio.pdf`. Copy lives
-in `components/content.ts`. Six featured projects show real screenshots
-(taken from that PDF); the other four are text-only cards.
+in `components/content.ts`. Seven featured projects show real screenshots
+(six from that PDF, PopSnap captured from its live site); the other four are text-only cards.
 
 ## Hard requirements (mechanical — checked by `.claude/gate.py`)
 Gate is un-gameable on facts: either it's true of the source/build or it
@@ -56,7 +56,7 @@ isn't. All of the following MUST be true for the gate to pass:
    as an `<a href="...">`.
 3. Positioning/tagline copy present near the top (a short one-line value
    statement in a heading, not just a name).
-4. All 10 project names present as text.
+4. All 11 project names present as text.
 5. CV/resume link present, pointing at a `.pdf`.
 6. LinkedIn link present as `<a href="...linkedin.com...">`.
 7. GitHub link present as `<a href="...github.com...">`.
@@ -65,7 +65,7 @@ isn't. All of the following MUST be true for the gate to pass:
    Next.js App Router, so not separately checked).
 9. A contact section present (`id="contact"` or a heading containing
    "Contact").
-10. Each of the six featured projects has a screenshot in `public/projects/`
+10. Each of the seven featured projects has a screenshot in `public/projects/`
     that the page renders.
 11. No plain `<style>` blocks and no CSS-in-JS library in `package.json`
     (styling must be Tailwind utility classes).

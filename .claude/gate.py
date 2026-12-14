@@ -34,6 +34,7 @@ PROJECT_NAMES = [
     "Electrohm Queue",
     "Electrohm TV",
     "HeyJuno",
+    "PopSnap",
 ]
 
 FEATURED_SCREENSHOTS = [
@@ -43,6 +44,7 @@ FEATURED_SCREENSHOTS = [
     "pattayarentacar",
     "gigcoins",
     "electrohmtv",
+    "popsnap",
 ]
 
 CSS_IN_JS_LIBS = ["styled-components", "@emotion/react", "@emotion/styled"]
@@ -183,7 +185,7 @@ def check_contact_section(text, failures):
 
 
 def check_project_images(text, failures):
-    """The six featured projects need a real screenshot: referenced in the
+    """The featured projects need a real screenshot: referenced in the
     source and present on disk. The other four are text-only cards by design."""
     missing = [
         slug

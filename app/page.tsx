@@ -257,7 +257,7 @@ export default function Home() {
             <article className={`${card} sm:col-span-2`}>
               <h3 className="text-lg font-bold text-ink">Also built</h3>
               <p className="mt-3 text-[15px] leading-relaxed text-body">
-                PopSnap, a wedding camera PWA (Next.js + Supabase). GoHighLevel automations, funnels
+                GoHighLevel automations, funnels
                 and agency-level API work across sub-accounts. AI chatbots and assistants with
                 retrieval over business documents.
               </p>

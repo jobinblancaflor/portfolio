@@ -3,7 +3,7 @@
 export const stats = [
   { value: "12+", label: "years in software & IT" },
   { value: "6+", label: "years building with Bubble.io" },
-  { value: "10", label: "featured projects in this portfolio" },
+  { value: "11", label: "featured projects in this portfolio" },
   { value: "Certified", label: "Bubble.io Developer, 2024" },
 ];
 
@@ -99,6 +99,16 @@ export const featuredProjects = [
     stack: "Web app, Vercel",
     url: "https://electrohm-haus-tv.vercel.app/",
     domain: "electrohm-haus-tv.vercel.app",
+  },
+  {
+    name: "PopSnap",
+    category: "Events",
+    image: "/projects/popsnap.jpg",
+    description:
+      "A shared disposable camera for weddings. Guests scan one QR code and shoot on their own phones, and every photo lands in one album that stays hidden until the reveal time the couple picks. Shots are saved on the phone first, so they upload even after bad venue Wi-Fi.",
+    stack: "Next.js, Supabase, PWA",
+    url: "https://popsnap-alpha.vercel.app/",
+    domain: "popsnap-alpha.vercel.app",
   },
 ];
 
